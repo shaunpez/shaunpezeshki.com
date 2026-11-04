@@ -31,7 +31,8 @@
     "check": "astro check",
     "deploy": "astro build && wrangler deploy",
     "audio": "node scripts/audio/generate-audio.js",
-    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md,css}\""
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md,css}\"",
+    "check:orbit-blog": "node scripts/check-orbit-blog.mjs"
   },
   "repository": {
     "type": "git",

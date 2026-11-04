@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "site": "https://shaunpezeshki.com",
+  "branch": "main",
+  "posts": {
+    "dir": "src/blog",
+    "file": "post-{n}.md"
+  },
+  "images": {
+    "dir": "src/blog/images",
+    "file": "{slug}-hero.{ext}",
+    "ref": "./images/{file}",
+    "required": true,
+    "maxBytes": 2000000,
+    "body": true
+  },
+  "url": "/{yyyy}/{mm}/{dd}/{slug}/",
+  "frontmatter": {
+    "fields": {
+      "title": "title",
+      "date": "date",
+      "slug": "slug",
+      "category": "category",
+      "description": "excerpt",
+      "image": "image",
+      "tags": "tags"
+    },
+    "fixed": {
+      "draft": false
+    }
+  },
+  "categories": [
+    "Career Development",
+    "Economy",
+    "History",
+    "Human Stories",
+    "LGBTQ+",
+    "Mental Health",
+    "Personal Development",
+    "Politics",
+    "Spirituality",
+    "Technology"
+  ],
+  "html": {
+    "allow": []
+  }
+}
