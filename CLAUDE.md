@@ -4,6 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
+Node 24, pinned in `.nvmrc` (Astro 7 needs 22.23.4 or newer). Run `nvm use` first if the build says Node is unsupported.
+
 ```bash
 npm run dev          # Start dev server at localhost:4321
 npm run build        # Production build into dist/
@@ -11,6 +13,8 @@ npm run preview      # Serve the production build locally
 npm run deploy       # Build + wrangler deploy to Cloudflare
 npm run audio        # Generate missing post audio with Google TTS (needs z_google/service-google-key.json)
 ```
+
+Deploys are automatic: `.github/workflows/deploy.yml` deploys every push to `main` and rebuilds daily at 11:00 UTC, so a post dated in the future goes live on its date with no manual step. It needs the GitHub secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` (`scripts/setup-auto-deploy.sh` sets the token). `npm run deploy` still works from a Mac for a manual push.
 
 ## Architecture
 
