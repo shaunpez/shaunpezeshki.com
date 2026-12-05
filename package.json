@@ -4,6 +4,9 @@
   "description": "A journey of a millennial techie navigating technology, personal growth, and diverse experiences in today's dynamic world.",
   "version": "0.1.0",
   "author": "Shaun Pezeshki",
+  "engines": {
+    "node": ">=24"
+  },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
@@ -20,7 +23,7 @@
     "tailwindcss": "^3.4.19"
   },
   "devDependencies": {
-    "prettier": "^2.8.8",
+    "prettier": "^3.10.2",
     "wrangler": "^4.151.3"
   },
   "license": "0BSD",

@@ -1,0 +1,46 @@
+# Deploys the site to Cloudflare on every push to main, and rebuilds daily so
+# future-dated posts go live on their date. Posts publish when their date is on
+# or before today in UTC (getPublishedPosts in src/lib/posts.ts), so 11:00 UTC
+# (6am Eastern in winter, 7am in summer) publishes each post on its morning.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - name: Deploy to Cloudflare
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Better Stack heartbeat for the daily run. Skipped until the secret exists.
+      - name: Heartbeat
+        if: github.event_name == 'schedule'
+        env:
+          HEARTBEAT_URL: ${{ secrets.BETTERSTACK_HEARTBEAT_URL }}
+        run: |
+          if [ -n "$HEARTBEAT_URL" ]; then curl -fsS -m 10 "$HEARTBEAT_URL"; fi
