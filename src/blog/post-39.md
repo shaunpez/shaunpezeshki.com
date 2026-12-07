@@ -1,5 +1,6 @@
 ---
 title: "Growing Up Gay: How Early Rejection and Acceptance Shaped My Identity"
+seoTitle: "How Early Rejection and Acceptance Shaped My Gay Identity"
 date: "2024-10-02"
 slug: "how-navigating-rejection-and-acceptance-shaped-my-gay-identity"
 category: "Personal Development"

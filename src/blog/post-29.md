@@ -1,5 +1,6 @@
 ---
 title: "How Does Grindr's Public Status Affect the Future of Digital Intimacy?"
+seoTitle: "What Grindr Going Public Means for Digital Intimacy"
 date: "2024-06-17"
 slug: "grindr-public-status-future-digital-intimacy"
 category: "LGBTQ+"
@@ -39,7 +40,7 @@ Now, as a public company, the focus has shifted to satisfying shareholders, whic
 
 ## Navigating the Shifts in Dating Apps
 
-The impact of Grindr's financial and operational changes is reflected in the personal experiences of its users. For me, Grindr was one of the first dating and hookup mobile apps I used back in 2011. The experience then was different but similar to now. I was still grappling with feelings of unattractiveness and struggling to find love. I turned to Grindr, a new app at the time, as an alternative outlet. Initially, I didn't have much luck and shifted my focus to hookups instead. Ironically, this change in mindset led me to one of my long-term partners.
+The impact of Grindr's financial and operational changes is reflected in the personal experiences of its users. For me, Grindr was one of the first dating and hookup mobile apps I used back in 2011. The experience then was different but similar to now. I was still [grappling with feelings of unattractiveness](/2024/06/03/lessons-understanding-from-gay-past-catfishing/) and struggling to find love. I turned to Grindr, a new app at the time, as an alternative outlet. Initially, I didn't have much luck and shifted my focus to hookups instead. Ironically, this change in mindset led me to one of my long-term partners.
 
 ## Early Days: Navigating a New World
 

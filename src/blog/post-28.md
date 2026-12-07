@@ -1,6 +1,7 @@
 ---
 title: "Do Circuit Parties Offer a Sense of Community or Just Fleeting Moments?"
-seoTitle: "Do Gay Circuit Parties Build Community?"
+seoTitle: "What Is a Circuit Party, and Does It Build Community?"
+seoDescription: "Circuit parties are big dance events popular in the gay community. After years away, I went back and found myself asking about community and connection."
 date: "2024-06-12"
 slug: "revisiting-the-circuit-reflections-gay-man-night-out"
 category: "LGBTQ+"

@@ -1,5 +1,6 @@
 ---
 title: "Fasting and Faith: A Spiritual Journey Across Traditions"
+seoDescription: "The Bahá'í fast teaches lessons about community bonds, self-discipline, and empathy that can guide one's spiritual journey."
 date: "2024-03-02"
 slug: "fasting-and-faith-a-spiritual-journey-across-traditions"
 category: "Spirituality"

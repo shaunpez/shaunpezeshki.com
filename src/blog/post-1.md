@@ -1,5 +1,6 @@
 ---
 title: "The Whirlwind of Millennial Existence"
+seoDescription: "A guide through existential uncertainty, introspection, and the darker recesses of life that make the human experience beautifully messy."
 date: "2024-02-18"
 slug: "embracing-uncertainty-millennial-existence"
 excerpt: "A guide through the whirlwinds of existential uncertainty, introspection, and the embrace of life's darker recesses that make the human experience beautifully messy."

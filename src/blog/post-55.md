@@ -1,5 +1,6 @@
 ---
 title: "A Year Ago I Only Asked AI Questions"
+seoDescription: "A year ago, AI was a faster search bar for me. Now it's part of almost everything I build. How that happened and what still frustrates me."
 date: "2026-12-04"
 slug: "my-year-with-ai"
 category: "AI"

@@ -1,5 +1,6 @@
 ---
 title: "How Much Influence Do Corporations Have Over Our Government?"
+seoDescription: "Corporations and government shape our daily lives. How much sway do big businesses really have over the laws and policies meant to serve the public?"
 date: "2024-08-27"
 slug: "corporate-influence-government"
 category: "Politics"

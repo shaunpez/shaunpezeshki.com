@@ -1,5 +1,6 @@
 ---
 title: "Is TikTok Facing Its Last Dance in the U.S.?"
+seoDescription: "How TikTok became part of daily life during the pandemic, and what its possible ban would mean for users and the broader digital landscape."
 date: "2024-04-20"
 slug: "is-tiktoks-facing-last-dance-us"
 category: "Technology"

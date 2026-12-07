@@ -1,5 +1,6 @@
 ---
 title: "Is Workplace Equality Real or Just a Buzzword?"
+seoDescription: "An inside look at a toxic workplace and the discrimination that minorities, women and others face, and why true equality at work still matters."
 date: "2024-04-03"
 slug: "toxic-workplace-equality"
 category: "Career Development"
