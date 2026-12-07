@@ -42,7 +42,7 @@ Here's where it gets even more complex. I love to go out, drink, flirt, and have
 
 ## A Leo's Dilemma
 
-Perhaps being a Leo adds another layer to this complexity. Known for our need for admiration and our fierce independence, it's no wonder I'm grappling with these contradictions. Leos are often seen as confident and self-assured, but we also crave validation and love. Navigating these dualities is part of my journey, and it's a path filled with introspection and growth.
+Perhaps being a Leo adds another layer to this complexity. Known for our need for admiration and our fierce independence, it's no wonder I'm grappling with these contradictions. Leos are often seen as confident and self-assured, but we also [crave validation](/2024/08/08/people-pleaser-to-self-advocate/) and love. Navigating these dualities is part of my journey, and it's a path filled with introspection and growth.
 
 ## Final Thoughts
 

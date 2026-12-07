@@ -1,5 +1,7 @@
 ---
 title: "Celebrating Naw Ruz - A Story of Tradition, Memories, and Renewal"
+seoTitle: "Celebrating Naw Ruz, the Persian New Year (Nowruz)"
+seoDescription: "How my family celebrated Naw Ruz (Nowruz), the Persian New Year, from my dad's community parties and goldfish giveaway to quieter years after he passed."
 date: "2024-03-19"
 slug: "celebrating-naw-ruz-story-tradition-memories-renewal"
 category: "Spirituality"
@@ -38,7 +40,7 @@ One particular Naw Ruz stands out vividly in my memory: the year my father decid
 
 ## A Turning Point After Dad's Passing
 
-The loss of my father marked a turning point in my family Naw Ruz observances. The absence of his organizational skills led to more subdued celebrations, focusing on the essence of the New Year rather than elaborate gatherings. This change prompted a period of reflection on the impact of his efforts and how they shaped my family's experience of Naw Ruz, highlighting the deep connection between personal relationships and cultural traditions.
+[The loss of my father](/2024/04/15/the-eulogy-unspoken-remembering-my-father/) marked a turning point in my family Naw Ruz observances. The absence of his organizational skills led to more subdued celebrations, focusing on the essence of the New Year rather than elaborate gatherings. This change prompted a period of reflection on the impact of his efforts and how they shaped my family's experience of Naw Ruz, highlighting the deep connection between personal relationships and cultural traditions.
 
 ## Reconnecting with Traditions
 
@@ -46,6 +48,6 @@ This year, I am inspired by a renewed desire to celebrate Naw Ruz. By having a s
 
 ## Keeping the Tradition Alive
 
-Celebrating Naw Ruz throughout my life has shown me how traditions can change and grow with us. Even though we might celebrate differently over time, what these traditions mean to us remains the same, giving us a sense of belonging and a chance to start anew. Looking forward to future Naw Ruz celebrations, I want to find new ways to honor these traditions. In doing so, I hope to create lasting memories and build stronger connections, keeping the spirit of my dad's celebrations alive.
+Celebrating Naw Ruz throughout my life has shown me how traditions can [change and grow with us](/2025/03/21/my-own-naw-ruz-growth-new-beginnings/). Even though we might celebrate differently over time, what these traditions mean to us remains the same, giving us a sense of belonging and a chance to start anew. Looking forward to future Naw Ruz celebrations, I want to find new ways to honor these traditions. In doing so, I hope to create lasting memories and build stronger connections, keeping the spirit of my dad's celebrations alive.
 
 </div>

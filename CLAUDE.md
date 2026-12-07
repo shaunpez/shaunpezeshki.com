@@ -41,8 +41,14 @@ draft: false
 tags:
   - Tag One
   - Tag Two
+# Optional, for search only (the page keeps title and excerpt):
+seoTitle: "Title Google shows, keyword first, 60 characters or fewer"
+seoDescription: "Description Google shows when the excerpt runs past 160 characters or misses the keyword"
+updated: "YYYY-MM-DD"   # last real edit; feeds dateModified and the sitemap
 ---
 ```
+
+Tags also pick the three "Keep reading" stories (most shared tags first), so reuse existing tags where they fit.
 
 Post URLs are `/{YYYY}/{MM}/{DD}/{slug}`. Drafts and future-dated posts are excluded at build time (`getPublishedPosts()` in `src/lib/posts.ts`).
 
@@ -53,13 +59,13 @@ Post URLs are `/{YYYY}/{MM}/{DD}/{slug}`. Drafts and future-dated posts are excl
 - `category/[category]/[...page].astro`: `/category/{slug}` and `/category/{slug}/2`, 8 per page. Slugs keep `+`, but links, canonicals and the sitemap use the encoded form (`/category/lgbtq%2B/`) because Cloudflare redirects the raw `+`. Use `categoryUrl()`.
 - `[yyyy]/[mm]/[dd]/[slug].astro`: single post
 - `styleguide.astro`: every token and shared component, rendered with real posts (noindex, not in sitemap). Check UI changes here first.
-- `rss.xml.ts`, sitemap via `@astrojs/sitemap`, `public/_redirects` for `/feed`
+- `rss.xml.ts`, `llms.txt.ts` (site map for AI assistants), sitemap via `@astrojs/sitemap` (story `lastmod` from frontmatter, in `astro.config.mjs`), `public/_redirects` for `/feed`
 
 ### Shared code
 
 - `src/lib/posts.ts`: `getPublishedPosts`, `postUrl`, `categoryUrl`, `categorySlug`, `readingTime`, `formatDate`, `SITE`, `PERSON` (Person schema: technical strategist, Up High Studio, Columbus). Use these; don't rebuild URL or date logic in pages.
 - Internal links always end in a slash (`/about/`, `/2026/05/04/slug/`), matching canonicals and how Cloudflare serves pages; a missing slash costs a redirect.
-- SEO voice: professional (technical strategist, 16+ years, websites, systems and workflows). Not product-role framing, and don't lead with AI. Titles that include "Shaun Pezeshki" are used as written; others get " | Shaun Pezeshki".
+- SEO voice: professional (technical strategist, 16+ years, websites, systems and workflows). Not product-role framing, and don't lead with AI. Titles that include "Shaun Pezeshki" and story titles are used as written; other pages get " | Shaun Pezeshki". Category title tags and intros live in `CATEGORY_INFO` (`src/lib/posts.ts`); a new category needs an entry there.
 - `src/layouts/BaseLayout.astro`: head/SEO/OG/JSON-LD, Google Analytics (skipped under Do Not Track), header, footer
 - `src/components/*.astro`: Header, Footer, Button, Photo (every image goes through it), PageHero, SplitRow, TextRow, Quotes, PostFeature, PostRow, PostMeta, Moments, ContactBand, BackToTop, CategoryNav, Pagination, AudioPlayer, Comments (Disqus). See DESIGN.md for the visual rules.
 

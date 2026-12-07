@@ -4,6 +4,15 @@ import ArrowIcon from "../components/ArrowIcon.astro"
 import PageHero from "../components/PageHero.astro"
 import headerImage from "../images/shaun-hero-v4.jpg"
 import bookstoreImage from "../images/shaun-bookstore3.jpg"
+import { PERSON, SITE } from "../lib/posts"
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  url: `${SITE.url}/chat-with-shaun/`,
+  name: "Contact Shaun Pezeshki",
+  mainEntity: PERSON,
+}
 
 const ways = [
   {
@@ -37,6 +46,7 @@ const ways = [
   description="Book a coffee chat or email Shaun Pezeshki, a technical strategist in Columbus, Ohio, about a project, a question or his company, Up High Studio."
   keywords="Shaun Pezeshki, coffee chat, Up High Studio, AI, systems, Proudly Paired, LGBTQ+ matchmaking, Columbus Ohio"
   image={headerImage.src}
+  jsonLd={jsonLd}
 >
   <PageHero image={bookstoreImage} alt="Shaun Pezeshki in front of a wall of books">
     <h1 data-reveal>Let's talk.</h1>

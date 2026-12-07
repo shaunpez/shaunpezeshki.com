@@ -1,4 +1,4 @@
-/feed / 301
-/feed/ / 301
+/feed /rss.xml 301
+/feed/ /rss.xml 301
 /category/ai-field-notes /category/ai/ 301
 /category/ai-field-notes/* /category/ai/ 301

@@ -1,5 +1,6 @@
 ---
 title: "What Happens When the Need to Please Others Undermines Your Self-Worth?"
+seoTitle: "How I Went From People Pleaser to Self-Advocate"
 date: "2024-08-08"
 slug: "people-pleaser-to-self-advocate"
 category: "Personal Development"
@@ -26,7 +27,7 @@ As the years rolled on, my tendency to please others solidified. Whether it was 
 
 Interestingly, my assertiveness had a curious trigger: I had to be completely against something to make a stand. It's like I needed to hit rock bottom before I could voice my dissent. This lack of middle ground made me a model people-pleaser—always bending, never breaking, until I was pushed to my limits.
 
-This ingrained habit of seeking approval also affected decisiveness. I often found myself caught in a loop. I second-guessed every choice I made. I constantly questioned if my decisions were correct. Instead of making assertive decisions, I would go in circles. I felt overwhelmed by the fear of making the wrong choice. This tendency not only drained me but also led to burnout from over-analyzing even the smallest decisions. It was as if my need to please others had made me incapable of trusting my own judgment. I felt paralyzed in the face of decisions. I kept constantly questioning my own choices.
+This ingrained habit of seeking approval also affected decisiveness. I often found myself caught in a loop. [I second-guessed every choice I made](/2024/07/08/paralysis-of-overthinking/). I constantly questioned if my decisions were correct. Instead of making assertive decisions, I would go in circles. I felt overwhelmed by the fear of making the wrong choice. This tendency not only drained me but also led to burnout from over-analyzing even the smallest decisions. It was as if my need to please others had made me incapable of trusting my own judgment. I felt paralyzed in the face of decisions. I kept constantly questioning my own choices.
 
 ## Lessons from Relationships and Personal Growth
 My longest relationship, which spanned three years, was a double-edged sword. On one hand, it gave me the strength and confidence to explore my own desires. On the other, I continued to prioritize my partner's needs above my own. The relationship pushed me to consider what I wanted but still left me playing second fiddle to my partner's preferences.
@@ -36,7 +37,7 @@ When I moved to San Francisco, I carried over the lessons learned from this rela
 ## From Self-Sacrifice to Genuine Relationships
 Returning to Michigan to care for my father was a new twist in my people-pleasing saga. Here, the sacrifices I made were driven by love rather than a need for approval. This experience taught me the importance of quality relationships. My father's illness and eventual passing emphasized the value of being there for those who truly mattered. It was a bittersweet realization that shaped my approach to future friendships and connections.
 
-Fast forward to Austin post-pandemic and I was again starting from scratch. I fell into old habits. I tried to fit in by being someone I wasn't—a bubbly overly extroverted version of myself. My attempts to please often left me feeling drained. I felt underappreciated. It was a harsh wake-up call. People often take more than they give, especially when effort isn't reciprocated. 
+Fast forward to [Austin post-pandemic](/2024/07/31/moving-to-austin-lessons-on-friendship-family-self-growth/) and I was again starting from scratch. I fell into old habits. I tried to fit in by being someone I wasn't—a bubbly overly extroverted version of myself. My attempts to please often left me feeling drained. I felt underappreciated. It was a harsh wake-up call. People often take more than they give, especially when effort isn't reciprocated. 
 
 I thought there was something wrong with me but in reality, I had placed too much importance on others. I forgot to consider who and what I truly wanted in the people around me. I was too focused on finding people to desire me rather than seeking out genuine connections that aligned with my own needs and values.
 

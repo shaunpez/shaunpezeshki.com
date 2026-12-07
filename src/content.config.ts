@@ -8,8 +8,13 @@ const blog = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      // Optional title and description for Google only; the page keeps title and excerpt.
+      seoTitle: z.string().optional(),
+      seoDescription: z.string().optional(),
       // Kept as the raw "YYYY-MM-DD" string so URLs never shift with timezones.
       date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+      // Last real edit, "YYYY-MM-DD". Feeds dateModified and the sitemap; falls back to date.
+      updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
       slug: z.string(),
       category: z.string(),
       excerpt: z.string(),
