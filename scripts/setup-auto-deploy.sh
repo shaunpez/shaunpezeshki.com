@@ -216,18 +216,8 @@ step "Copy the token. Cloudflare shows it only once."
 ask_secret CLOUDFLARE_API_TOKEN "Paste the token:"
 set_secret CLOUDFLARE_API_TOKEN "$CLOUDFLARE_API_TOKEN"
 
-stage "GitHub: turn it on"
-say "Merging the pull request puts the deploy workflow on main."
-say "From then on, every change to main deploys, and the site rebuilds daily at 6am Eastern."
-PR=$(gh pr list --head ai-field-notes --json number --jq '.[0].number' 2>/dev/null || true)
-if [[ -z "$PR" ]]; then
-  warn "No open pull request from ai-field-notes. Merge it on GitHub, then you're done."
-elif confirm "Merge pull request #$PR now?"; then
-  gh pr merge "$PR" --merge --delete-branch
-  note "Deploying now. Watch it with: gh run watch"
-else
-  SKIPPED+=("Merge pull request #$PR on GitHub")
-fi
+stage "GitHub: deploys"
+say "The deploy workflow is on main: every change to main deploys, and the site rebuilds daily at 6am Eastern."
 
 finish
 }
