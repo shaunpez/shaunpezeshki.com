@@ -2,7 +2,7 @@
 title: "A Year Ago I Only Asked AI Questions"
 date: "2026-12-04"
 slug: "my-year-with-ai"
-category: "AI Field Notes"
+category: "AI"
 excerpt: "A year ago, AI was a faster search bar for me. Now it's part of almost everything I build. Here is how that happened, what still frustrates me, and why I'm going to start writing about it."
 image: "./images/my-year-with-ai.jpg"
 draft: false

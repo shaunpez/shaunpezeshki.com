@@ -2,7 +2,7 @@
 title: "I Tested RAG and Graphify on My Studio's Notes"
 date: "2026-12-06"
 slug: "rag-vs-graphify"
-category: "AI Field Notes"
+category: "AI"
 excerpt: "My AI agents read a pile of notes before they do anything. I wanted to know the cheapest way for them to find one fact, so I tested two approaches on the same twenty questions."
 image: "./images/rag-vs-graphify.jpg"
 draft: false
