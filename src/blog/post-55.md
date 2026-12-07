@@ -8,7 +8,6 @@ image: "./images/my-year-with-ai.jpg"
 draft: false
 tags:
   - AI
-  - AI Field Notes
   - Claude Code
   - Workflows
   - Technical Strategy
@@ -30,7 +29,7 @@ Getting here took a lot longer than the headlines make it sound. It was messier 
 
 I'm always building something, and almost none of it leaves my laptop. I want to change that.
 
-So this is the first post in a new series on the blog. I'm calling it AI Field Notes.
+So I'm going to start writing about it here, under AI.
 
 ## It Started With Keeping Up
 
@@ -134,7 +133,7 @@ I don't have that answer yet. When I do, I'll write about it here.
 
 Most of what I build, you never see. Not the test I ran, not what it cost, not what broke along the way.
 
-That's what AI Field Notes is for. Real projects. Real numbers when I have them. The things I'd skip next time.
+That's what these AI posts are for. Real projects. Real numbers when I have them. The things I'd skip next time.
 
 Some posts will get technical. I'll keep them readable anyway.
 
