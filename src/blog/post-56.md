@@ -5,7 +5,7 @@ date: "2026-12-06"
 slug: "rag-vs-graphify"
 category: "AI"
 excerpt: "My AI agents read a pile of notes before they do anything. I wanted to know the cheapest way for them to find one fact, so I tested two approaches on the same twenty questions."
-image: "./images/rag-vs-graphify.jpg"
+image: "./images/graphify-knowledge-graph.jpg"
 draft: false
 tags:
   - AI
@@ -15,7 +15,7 @@ tags:
   - Knowledge Management
 ---
 
-![An open drawer of index cards in a wooden library card catalog](./images/rag-vs-graphify.jpg)
+![Graphify's map of my studio's notes, about 500 concepts as dots colored by topic, with lines between the ones it connected](./images/graphify-knowledge-graph.jpg)
 
 <div class="prose prose-lg max-w-none mt-10">
 
