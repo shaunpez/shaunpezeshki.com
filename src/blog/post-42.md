@@ -2,7 +2,7 @@
 title: "π0 (Pi-Zero) and the Dawn of Truly Intelligent Machines"
 date: "2024-11-14"
 slug: "pi-zero-intelligent-machines"
-category: "Technology"
+category: "AI"
 excerpt: "π0 (Pi-Zero) blurs the line between human capability and machine precision. But are we ready for it?"
 image: "./images/robotics-hand-coffee.jpg"
 draft: false

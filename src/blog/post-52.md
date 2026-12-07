@@ -2,7 +2,7 @@
 title: "AI Is Not Making You More Productive. Yet."
 date: "2026-03-05"
 slug: "ai-not-making-you-more-productive-yet"
-category: "Technology"
+category: "AI"
 excerpt: "The on-the-ground feedback from people using AI does not match the hype. History tells us why."
 image: "./images/ai-productivity-electricity.jpg"
 draft: false

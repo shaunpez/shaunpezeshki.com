@@ -2,7 +2,7 @@
 title: "Navigating Future Careers in an AI-Driven World"
 date: "2024-02-20"
 slug: "navigating-the-future-ai-jobs-and-the-millennial-conundrum"
-category: "Technology"
+category: "AI"
 excerpt: "Reflecting on the future of work amidst tech layoffs, economic uncertainties, and the widening wealth gap."
 image: "./images/future-ai-v2.jpg"
 draft: false
