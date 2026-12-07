@@ -9,7 +9,7 @@ image: "./images/rag-vs-graphify.jpg"
 draft: false
 tags:
   - AI
-  - AI Field Notes
+  - Building With AI
   - RAG
   - Graphify
   - Knowledge Management
