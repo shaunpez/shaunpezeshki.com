@@ -1,5 +1,6 @@
 ---
 title: "Who Decides Our Worth: Can the Gay Asian Community Overcome External Stereotypes?"
+seoTitle: "Can the Gay Asian Community Overcome Stereotypes?"
 date: "2024-04-30"
 slug: "challenges-gay-asian-community"
 category: "LGBTQ+"

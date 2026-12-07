@@ -1,5 +1,6 @@
 ---
 title: "Exploring M&A: Is This My Next Big Step in Entrepreneurship?"
+seoDescription: "After years of supporting small business owners, mergers and acquisitions offer a chance to make a direct impact in minority and LGBTQ+ communities."
 date: "2024-09-17"
 slug: "exploring-ma-next-big-step-in-entrepreneurship"
 category: "Career Development"

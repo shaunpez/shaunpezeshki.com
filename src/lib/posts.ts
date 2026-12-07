@@ -28,6 +28,21 @@ export const PERSON = {
 
 export const POSTS_PER_PAGE = 8
 
+/** Title tag and one-line intro per category. A category missing here falls back to "{name} stories". */
+export const CATEGORY_INFO: Record<string, { title: string; intro: string }> = {
+  AI: { title: "Writing on AI at Work", intro: "How I use AI in my studio, what I tested on my own notes, and where I think it's heading." },
+  "Career Development": { title: "Writing on Careers and Client Work", intro: "Job hunting, hard clients and the turns my own career has taken." },
+  Economy: { title: "Writing on the U.S. Economy", intro: "Prices, jobs and what I think comes next for the country." },
+  History: { title: "Writing on History", intro: "Looking back to make sense of the news, starting with Iran." },
+  "Human Stories": { title: "Interviews and Family Stories", intro: "Stories from people I know and from my own family, told the way they happened." },
+  "LGBTQ+": { title: "Writing on Gay Life and LGBTQ+ Community", intro: "Dating, circuit parties, Pride and showing up, from my own life as a gay man." },
+  "Mental Health": { title: "Writing on Mental Health", intro: "Rejection, Sunday scaries and the things that get in my head, written plainly." },
+  "Personal Development": { title: "Writing on Personal Growth", intro: "People pleasing, overthinking, moving cities and working out who I am." },
+  Politics: { title: "Writing on U.S. Politics", intro: "Elections, immigration and corporate power, from where I sit." },
+  Spirituality: { title: "Writing on Faith and Naw Ruz", intro: "Fasting, Naw Ruz and the Bahá'í and Persian traditions in my family." },
+  Technology: { title: "Writing on Technology", intro: "TikTok, quantum computing and other tech news I couldn't stop thinking about." },
+}
+
 const today = () => new Date().toISOString().slice(0, 10)
 
 /** Published posts, newest first. Drafts and future-dated posts are excluded. */

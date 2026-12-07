@@ -1,5 +1,6 @@
 ---
 title: "Is the Paralysis of Overthinking Holding You Back from Personal Growth?"
+seoTitle: "Is the Paralysis of Overthinking Holding You Back?"
 date: "2024-07-08"
 slug: "paralysis-of-overthinking"
 category: "Personal Development"

@@ -4,7 +4,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro"
 import CategoryNav from "../../../components/CategoryNav.astro"
 import PostRow from "../../../components/PostRow.astro"
 import Pagination from "../../../components/Pagination.astro"
-import { POSTS_PER_PAGE, SITE, categorySlug, categoryUrl, getCategories, getPublishedPosts, postUrl } from "../../../lib/posts"
+import { CATEGORY_INFO, POSTS_PER_PAGE, SITE, categorySlug, categoryUrl, getCategories, getPublishedPosts, postUrl } from "../../../lib/posts"
 
 export const getStaticPaths = (async () => {
   const posts = await getPublishedPosts()
@@ -28,11 +28,13 @@ export const getStaticPaths = (async () => {
 
 const { category, categories, total, currentPage, numPages, posts } = Astro.props
 const path = categoryUrl(category)
+const info = CATEGORY_INFO[category]
+const count = `${total} ${total === 1 ? "story" : "stories"}`
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ItemList",
   name: category,
-  description: `${category} stories by Shaun Pezeshki.`,
+  description: info?.intro ?? `${category} stories by Shaun Pezeshki.`,
   url: SITE.url + path,
   itemListElement: posts.map((post, index) => ({
     "@type": "ListItem",
@@ -43,15 +45,17 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${category} stories`}
-  description={`${category} stories by Shaun Pezeshki, from Threads of Perspective. Most come with a narrated version you can listen to.`}
+  title={info?.title ?? `${category} stories`}
+  description={info
+    ? `${info.intro} ${count} by Shaun Pezeshki, most with a narrated version.`
+    : `${category} stories by Shaun Pezeshki, from Threads of Perspective. Most come with a narrated version you can listen to.`}
   jsonLd={jsonLd}
   noindex={currentPage > 1}
 >
   <section class="page-head" data-reveal-group>
     <div class="shell">
       <h1 data-reveal>{category}</h1>
-      <p class="page-head__lede" data-reveal>{total} {total === 1 ? "story" : "stories"} from Threads of Perspective.</p>
+      <p class="page-head__lede" data-reveal>{info ? `${info.intro} ${count}.` : `${count} from Threads of Perspective.`}</p>
       <CategoryNav categories={categories} />
     </div>
   </section>

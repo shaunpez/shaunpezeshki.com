@@ -1,5 +1,6 @@
 ---
 title: "When Pride Becomes Performance: My Complex Feelings About the Gay Community"
+seoTitle: "When Pride Becomes Performance in the Gay Community"
 date: "2025-07-22"
 slug: "pride-becomes-performance-gay-community"
 excerpt: "Why being lectured about Pride history by the same people who have consistently marginalized you feels particularly hollow."

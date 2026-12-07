@@ -1,5 +1,6 @@
 ---
 title: "The State of the Economy: What's Next for the U.S.?"
+seoDescription: "The U.S. economy faces big swings, with recent stock market drops and a mixed jobs report pointing to challenges and uncertainty ahead."
 date: "2024-08-05"
 slug: "state-of-the-economy-whats-next"
 category: "Economy"

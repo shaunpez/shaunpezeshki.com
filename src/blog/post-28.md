@@ -1,5 +1,7 @@
 ---
 title: "Do Circuit Parties Offer a Sense of Community or Just Fleeting Moments?"
+seoTitle: "What Is a Circuit Party, and Does It Build Community?"
+seoDescription: "Circuit parties are big dance events popular in the gay community. After years away, I went back and found myself asking about community and connection."
 date: "2024-06-12"
 slug: "revisiting-the-circuit-reflections-gay-man-night-out"
 category: "LGBTQ+"
@@ -45,7 +47,7 @@ Yet, despite all the awkward moments, there’s something undeniably captivating
 ## The 4 AM Existential Crisis
 As the night finally staggered to a close, I stumbled out into the harsh glow of 4 AM, my body weary, my soul slightly more tarnished, but my mind buzzing with a mix of nostalgia and a lingering sense of "what the actual hell happened tonight?"
 
-In those still, quiet moments, I found myself grappling with the age-old question: do events like these truly offer a sense of community and belonging, or are they just fleeting moments of connection, destined to dissipate with the first rays of dawn?
+In those still, quiet moments, I found myself grappling with the age-old question: do events like these truly offer [a sense of community and belonging](/2024/05/16/gay-third-spaces/), or are they just fleeting moments of connection, destined to dissipate with the first rays of dawn?
 
 Maybe the answer lies somewhere in the ambiguous middle. Maybe the temporary highs and the pulsating, sweaty embraces are merely a means to an end, a pathway to forge bonds that transcend the ephemeral. Or maybe, just maybe, we're all just a bunch of sad, lost souls desperately seeking connection in a world that often feels too vast, too isolating, too sober.
 
@@ -57,6 +59,6 @@ Will I go back again? Probably. However, the day-after hangover sometimes simply
 Although...I probably wouldn't mind a nice coffee shop with good conversation as well.
 
 ## The Choice
-In the end, the choice is ours: to cling to the temporary or to seek something more lasting, to embrace the moment or to chase something deeper. And as for me? Well, let’s just say that while I may have mostly outgrown the relentless party scene, I’ll never lose my appreciation for the sense of community and belonging that it once offered — even if it was only for a short time.
+In the end, the choice is ours: to cling to the temporary or to seek something more lasting, to embrace the moment or to chase something deeper. And as for me? Well, let’s just say that while I may have mostly [outgrown the relentless party scene](/2024/03/14/transition-from-party-animal-to-something-else/), I’ll never lose my appreciation for the sense of community and belonging that it once offered — even if it was only for a short time.
 
 </div>

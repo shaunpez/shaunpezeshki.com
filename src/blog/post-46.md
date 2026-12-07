@@ -20,7 +20,7 @@ tags:
 
 ## A New Year, A New Me?
 
-Naw Ruz, the Persian New Year, is a celebration of renewal.  
+[Naw Ruz, the Persian New Year](/2024/03/19/celebrating-naw-ruz-story-tradition-memories-renewal/), is a celebration of renewal.  
 It marks the first day of spring and brings a sense of new beginnings.
 
 This year, it hits different.  

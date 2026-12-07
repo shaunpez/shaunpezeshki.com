@@ -1,5 +1,6 @@
 ---
 title: "Interview with Fares: Growing Up Bahá'í and Gay in Iran"
+seoDescription: "An intimate conversation with Fares about gay life in Iran, growing up Bahá'í in a country where both his faith and his sexuality are persecuted."
 date: "2024-06-28"
 slug: "interview-with-fares-growing-up-bahai-and-gay-in-iran"
 category: "Human Stories"

@@ -1,5 +1,7 @@
 ---
 title: "10 Invalidating Phrases in Relationships: Why They Hurt and What to Say Instead"
+seoTitle: "10 Invalidating Phrases That Hurt Your Partner's Feelings"
+seoDescription: "Drawing from personal experience, 10 invalidating phrases that hurt your partner's feelings and damage relationships, and what to say instead."
 date: "2024-08-29"
 slug: "invalidating-phrases-relationships"
 category: "Personal Development"

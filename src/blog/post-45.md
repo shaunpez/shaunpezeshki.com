@@ -1,5 +1,6 @@
 ---
 title: "Quantum Computing: How Your Passwords Became Obsolete Overnight"
+seoTitle: "Quantum Computing Could Make Your Passwords Obsolete"
 date: "2025-03-22"
 slug: "quantum-computing-password-security"
 category: "Technology"

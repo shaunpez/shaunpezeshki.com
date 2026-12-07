@@ -1,5 +1,6 @@
 ---
 title: "I Tested RAG and Graphify on My Studio's Notes"
+seoDescription: "My AI agents read a pile of notes before they do anything. I tested RAG and Graphify on the same twenty questions to find the cheapest way to one fact."
 date: "2026-12-06"
 slug: "rag-vs-graphify"
 category: "AI"

@@ -1,5 +1,6 @@
 ---
 title: "From Heritage to Pride Month: Celebrating Asian and LGBTQ+ Identities"
+seoTitle: "Celebrating Asian and LGBTQ+ Identities During Pride Month"
 date: "2024-06-01"
 slug: "from-heritage-to-pride-celebrating-asian-lgbtq-identities"
 category: "LGBTQ+"

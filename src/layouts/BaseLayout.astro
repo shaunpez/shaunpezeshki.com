@@ -22,8 +22,9 @@ interface Props {
 
 const { title, description = SITE.description, image, keywords, noindex = false, jsonLd, type = "website", published } =
   Astro.props
-// Titles that already name me (Home, About, Contact) are used as written.
-const fullTitle = title.includes(SITE.title) ? title : `${title} | ${SITE.title}`
+// Titles that already name me (Home, About, Contact) are used as written. Stories skip the name:
+// Google shows the site name on its own line, and the suffix pushed most story titles past 60 characters.
+const fullTitle = title.includes(SITE.title) || type === "article" ? title : `${title} | ${SITE.title}`
 // Encode each path segment so /category/lgbtq+/ becomes the %2B form Cloudflare serves without a redirect.
 const canonicalPath = Astro.url.pathname.split("/").map(segment => encodeURIComponent(decodeURIComponent(segment))).join("/")
 const canonical = new URL(canonicalPath, SITE.url).href

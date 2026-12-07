@@ -8,47 +8,71 @@ import AudioPlayer from "../../../../components/AudioPlayer.astro"
 import Comments from "../../../../components/Comments.astro"
 import PostMeta from "../../../../components/PostMeta.astro"
 import PostRow from "../../../../components/PostRow.astro"
-import { PERSON, SITE, getPublishedPosts, postUrl } from "../../../../lib/posts"
+import { PERSON, SITE, categoryUrl, getPublishedPosts, postUrl } from "../../../../lib/posts"
 
 export const getStaticPaths = (async () => {
   const posts = await getPublishedPosts()
   return posts.map(post => {
     const [yyyy, mm, dd] = post.data.date.split("-")
-    // Keep reading: newest stories from the same category first, then the newest overall.
-    const others = posts.filter(other => other !== post)
-    const more = [
-      ...others.filter(other => other.data.category === post.data.category),
-      ...others.filter(other => other.data.category !== post.data.category),
-    ].slice(0, 3)
+    // Keep reading: stories sharing the most tags first, then the same category, newest first on ties.
+    const tags = new Set(post.data.tags)
+    const score = (other: typeof post) =>
+      other.data.tags.filter(tag => tags.has(tag)).length * 2 + (other.data.category === post.data.category ? 1 : 0)
+    const more = posts
+      .filter(other => other !== post)
+      .map((other, index) => ({ other, index, score: score(other) }))
+      .sort((a, b) => b.score - a.score || a.index - b.index)
+      .slice(0, 3)
+      .map(({ other }) => other)
     return { params: { yyyy, mm, dd, slug: post.data.slug }, props: { post, more, total: posts.length } }
   })
 }) satisfies GetStaticPaths
 
 const { post, more, total } = Astro.props
-const { title, date, slug, category, excerpt, tags, image } = post.data
+const { title, seoTitle, seoDescription, date, updated, slug, category, excerpt, tags, image } = post.data
 const { Content } = await render(post)
 const url = SITE.url + postUrl(post)
 const ogImage = image ? (await getImage({ src: image, width: 1200, format: "jpg" })).src : undefined
 const artwork = ogImage && new URL(ogImage, SITE.url).href
 const hasTikTok = post.body?.includes("tiktok-embed")
 const postClass = `post-${slug.replace(/[^a-z0-9-]/gi, "-").toLowerCase()}`
+const description = seoDescription ?? excerpt
+const isoDate = (day: string) => new Date(`${day}T12:00:00Z`).toISOString()
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: title,
-  description: excerpt,
-  datePublished: new Date(`${date}T12:00:00Z`).toISOString(),
-  author: { "@type": "Person", "@id": PERSON["@id"], name: PERSON.name, url: `${SITE.url}/about/` },
-  publisher: { "@type": "Person", "@id": PERSON["@id"], name: PERSON.name, url: PERSON.url },
-  mainEntityOfPage: url,
-  image: artwork,
-  url,
-  genre: category,
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": `${url}#article`,
+      headline: title,
+      description,
+      datePublished: isoDate(date),
+      dateModified: isoDate(updated ?? date),
+      author: { "@type": "Person", "@id": PERSON["@id"], name: PERSON.name, url: `${SITE.url}/about/` },
+      publisher: { "@type": "Person", "@id": PERSON["@id"], name: PERSON.name, url: PERSON.url },
+      isPartOf: { "@id": `${SITE.url}/#website` },
+      mainEntityOfPage: url,
+      image: artwork,
+      url,
+      articleSection: category,
+      keywords: tags,
+      wordCount: post.body?.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length,
+      inLanguage: "en-US",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Stories", item: `${SITE.url}/blog/` },
+        { "@type": "ListItem", position: 2, name: category, item: SITE.url + categoryUrl(category) },
+        { "@type": "ListItem", position: 3, name: title },
+      ],
+    },
+  ],
 }
 ---
 
-<BaseLayout title={title} description={excerpt} image={ogImage} jsonLd={jsonLd} type="article" published={date}>
+<BaseLayout title={seoTitle ?? title} description={description} image={ogImage} jsonLd={jsonLd} type="article" published={date}>
   <article class={`story ${postClass}`}>
     <header class="shell shell--narrow story__head" data-reveal-group>
       <a class="text-link text-link--back" href="/blog/" data-reveal><ArrowIcon /> All stories</a>

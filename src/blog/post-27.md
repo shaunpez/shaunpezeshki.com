@@ -1,5 +1,6 @@
 ---
 title: "Fake Pics, Real Lessons: Understanding a Gay Catfishing Past"
+seoTitle: "Gay Catfishing and the Real Lessons of My Past"
 date: "2024-06-03"
 slug: "lessons-understanding-from-gay-past-catfishing"
 category: "LGBTQ+"
@@ -30,7 +31,7 @@ Being a closeted gay Filipino-Iranian teen in the early 2000s wasn't exactly a w
 
 So, like many desperate young gays, I turned to the internet - those glorious, unmoderated cesspools of AIM chatrooms, manhunt.net messages, and personal ads. Ahh, memories of exchanging "ASL" (Age, Sex, Location) messages with randos from across the globe.
 
-My eager disclosures of "18/M/Michigan" were often met with a deafening silence or outright insults about my looks and ethnicity. It stung. Those soul-crushing blows to my self-esteem as a new gay just looking for a connection? I haven't forgotten.
+My eager disclosures of "18/M/Michigan" were often met with a deafening silence or outright [insults about my looks and ethnicity](/2024/04/30/challenges-gay-asian-community/). It stung. Those soul-crushing blows to my self-esteem as a new gay just looking for a connection? I haven't forgotten.
 
 ## Why I (Briefly) Catfished
 
@@ -48,7 +49,7 @@ After that mortifying phase, my journey continued with lots of soul-searching, q
 
 These days, I only catfish people by sending them thirst traps of Danny DeVito. Hey, you're welcome.
 
-In all seriousness, embracing my identities as a gay man of mixed Asian-Middle Eastern descent is still a long, messy process. I'm still trying to overcome internalized biases, a lack of role models, and near-constant microaggressions about not being "really" Asian or queer enough.
+In all seriousness, embracing my identities as a gay man of [mixed Asian-Middle Eastern descent](/2024/06/01/from-heritage-to-pride-celebrating-asian-lgbtq-identities/) is still a long, messy process. I'm still trying to overcome internalized biases, a lack of role models, and near-constant microaggressions about not being "really" Asian or queer enough.
 
 But I'm here, I'm queer, and I absolutely celebrate who I am today - with zero apologies. Every part of my story, including those cringeworthy younger years, shaped the person I eventually became.
 

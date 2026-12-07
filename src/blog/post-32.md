@@ -1,5 +1,7 @@
 ---
 title: "What Moving to Austin Taught Me About Friendship, Family, and Self-Growth"
+seoTitle: "What Moving to Austin Taught Me About Friendship and Family"
+seoDescription: "Moving to Austin, TX, was meant to be a fresh start. It turned into unexpected challenges and lessons about friendship, family, and personal growth."
 date: "2024-07-31"
 slug: "moving-to-austin-lessons-on-friendship-family-self-growth"
 category: "Personal Development"
