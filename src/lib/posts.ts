@@ -30,7 +30,7 @@ export const POSTS_PER_PAGE = 8
 
 /** Title tag and one-line intro per category. A category missing here falls back to "{name} stories". */
 export const CATEGORY_INFO: Record<string, { title: string; intro: string }> = {
-  AI: { title: "Writing on AI at Work", intro: "How I use AI in my studio, what I tested on my own notes, and where I think it's heading." },
+  AI: { title: "Writing on AI at Work", intro: "How I use AI agents in my company, what I tested on our AI brain, and where I think it's heading." },
   "Career Development": { title: "Writing on Careers and Client Work", intro: "Job hunting, hard clients and the turns my own career has taken." },
   Economy: { title: "Writing on the U.S. Economy", intro: "Prices, jobs and what I think comes next for the country." },
   History: { title: "Writing on History", intro: "Looking back to make sense of the news, starting with Iran." },
