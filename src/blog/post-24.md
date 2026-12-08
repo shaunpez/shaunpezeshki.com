@@ -40,7 +40,7 @@ Maintaining the relationship with the more cooperative partner is still crucial.
 
 ## Conclusion
 
-In business, saying no can be as important as saying yes. Clients who are unwilling to invest in their success can drain resources and morale. It's essential to balance maintaining good relationships with protecting the integrity and reputation of your business. At Up High Studio, we strive to work with clients who value our expertise and are willing to invest in quality solutions, ensuring mutual success.
+In business, saying no can be as important as saying yes. Clients who are unwilling to invest in their success can drain resources and morale. It's essential to balance maintaining good relationships with protecting the integrity and reputation of your business. At [Up High Studio](https://uphighstudio.com/), we strive to work with clients who value our expertise and are willing to invest in quality solutions, ensuring mutual success.
 
 Navigating these challenging situations with tact and honesty is key to sustaining a thriving business. By setting clear boundaries and prioritizing quality, we can foster positive, long-term relationships with clients who truly appreciate our work.
 

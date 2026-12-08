@@ -27,7 +27,7 @@ Before my agents do anything, they load context from it.
 
 The idea comes from Andrej Karpathy, who [wrote about using AI to keep a personal wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). You drop in raw sources. The AI keeps a wiki on top of them. A rules file tells it how.
 
-I run my company, Up High Studio, this way now.
+I run my company, [Up High Studio](https://uphighstudio.com/), this way now.
 
 But the brain keeps growing, and that made me wonder.
 
