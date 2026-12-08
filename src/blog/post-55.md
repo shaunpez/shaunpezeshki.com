@@ -83,7 +83,7 @@ Skills and plugins came first. They're written instructions the AI follows for o
 
 Then structure.
 
-Every part of my life now has what I call a brain. One for my studio, one for HRC Columbus, one for me. Each holds what we know, what we decided, and how the brand looks and sounds.
+Every part of my life now has what I call a brain. One for my company, one for HRC Columbus, one for me. Each holds what we know, what we decided, and how the brand looks and sounds.
 
 On top of those sits a hub I call my chief of staff. It tracks my priorities, my tools and the rules every project follows.
 
@@ -119,7 +119,7 @@ Here is the honest part.
 
 The tools got good. Figuring out what to build with them, and how to make a living from it, is harder.
 
-I'm a technical strategist with a studio to run. I want all of this to turn into income. I'm still working out how.
+I'm a technical strategist with a company to run. I want all of this to turn into income. I'm still working out how.
 
 Right now I'm thinking through a content management system for my clients. I keep going back and forth on what it should be.
 
@@ -139,7 +139,7 @@ That's what Building With AI is for. Real projects. Real numbers when I have the
 
 Some posts will get technical. I'll keep them readable anyway.
 
-Next up is a test I ran on my studio's notes. I compared two ways for AI to search them and scored both on twenty questions.
+Next up is [a test I ran on my company's brain](/2026/12/06/rag-vs-graphify/). I compared two ways for AI agents to search it and scored both on twenty questions.
 
 The results weren't close.
 
