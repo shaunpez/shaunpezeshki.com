@@ -19,6 +19,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write # commits new post audio back to main
     steps:
       - uses: actions/checkout@v4
 
@@ -28,6 +30,30 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # Records audio for new posts and re-records posts whose text changed
+      # (scripts/audio/generate-audio.js), then commits the files to main.
+      # Until the GOOGLE_TTS_KEY secret exists, it only warns.
+      - name: Post audio
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: |
+          if [ -z "$GOOGLE_TTS_KEY" ]; then
+            npm run check:audio || echo "::warning::Post audio is missing or out of date. Run npm run audio, or add the GOOGLE_TTS_KEY secret."
+            exit 0
+          fi
+          mkdir -p z_google
+          printf '%s' "$GOOGLE_TTS_KEY" > z_google/service-google-key.json
+          npm run audio
+          rm z_google/service-google-key.json
+          git add public/audio scripts/audio/hashes.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Record post audio"
+            git pull --rebase
+            git push
+          fi
 
       - run: npm run build
 
