@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+Shaun's personal website, shaunpezeshki.com. Brain: `~/.superset/Projects/shaun/shaun-brain` (its row in `repos.md`, and "The website" in `me/overview.md`). Decisions about the site and its writing go there, not here. `DESIGN.md` and `PRODUCT.md` in this repo stay the source of truth for the look and the audience; the brain's `brand/README.md` copies them.
+
 ## Commands
 
 Node 24, pinned in `.nvmrc` (Astro 7 needs 22.23.4 or newer). Run `nvm use` first if the build says Node is unsupported.
@@ -76,3 +78,36 @@ One global stylesheet, `src/styles/global.css`, with color tokens on `:root` (se
 ### Numbering convention
 
 Posts are numbered sequentially (`post-1.md` through current). The next post is one higher than the highest existing number in `src/blog/`.
+
+## Design
+Before designing a page or section, pull references with the `design-references` skill: the website row for pages, and the social row for OG images and share cards. The `impeccable` skill is installed here (`.claude/skills/impeccable`).
+
+## Monitoring
+The site is live: the custom domain in `wrangler.jsonc`, and `.github/workflows/deploy.yml` deploys it. Better Stack already checks the home page (monitor "shaunpezeshki.com", seen 2026-12-06). The daily rebuild pings a heartbeat only once the GitHub secret `BETTERSTACK_HEARTBEAT_URL` exists, and it doesn't yet. To turn it on, create a daily heartbeat through the `betterstack` MCP and save its URL as that secret (chief-of-staff `tools.md`, "Uptime monitoring").
+
+## Go-live
+Run the `go-live` skill whenever a change adds sign-ins, payments, trackers or sensitive data. The site already loads Google Analytics (`src/layouts/BaseLayout.astro`, skipped under Do Not Track) and Disqus (`src/components/Comments.astro`) with no consent banner, and there is no `docs/go-live.md` yet, so the first run is due now.
+
+## Rules and what enforces them
+
+Code Standard (`~/.claude/skills/code-standard/SKILL.md`): when Shaun corrects an agent, the correction becomes a check that fails, and gets a row here. "Judgment call" marks a rule no check can make.
+
+| Rule | Enforced by | Added |
+|---|---|---|
+| Every post's frontmatter matches the schema above | The `blog` collection schema in `src/content.config.ts`: `npm run build` fails on a bad post | Before 2026-12-06 |
+| Nothing deploys unless the site builds | The `npm run build` step before `wrangler deploy`, `.github/workflows/deploy.yml` | Before 2026-12-06 |
+| `orbit-blog.json` stays valid, so Orbit can write posts here | `npm run check:orbit-blog` (`scripts/check-orbit-blog.mjs`); not in CI, run it by hand | Before 2026-12-06 |
+| Keys and the Google service key stay out of git | `.gitignore` (`.env*`, `z_google/`) | Before 2026-12-06 |
+| The privacy policy names every tracker and third party the site loads | Judgment call (`src/pages/privacy-policy.astro`) | Before 2026-12-06 |
+
+## Checks
+Run the checks for the size of the change (global CLAUDE.md, "Testing"). There are no tests and no linter; Prettier (`npm run format`) formats but nothing checks it.
+
+| Size | What changed | Run |
+|---|---|---|
+| None | `CLAUDE.md`, `PRODUCT.md`, `DESIGN.md`, notes | Nothing |
+| Small | A post, a page, a component, styles | `npm run build` (80 pages, about 50 seconds). Look at UI changes on `/styleguide/` with `npm run dev` |
+| Medium | `src/lib/`, `src/layouts/`, `src/content.config.ts`, `orbit-blog.json` | `npm run build`, then `npm run check:orbit-blog` (under a second) |
+| Large | `package.json`, the lockfile, `.nvmrc`, `astro.config.mjs`, `tsconfig.json`, `wrangler.jsonc`, the workflow | `npm ci` (about 15 seconds), then the medium checks |
+
+`npm run check` (`astro check`, the typecheck) fails today because `@astrojs/check` and `typescript` aren't in `package.json`. Installed without saving (2026-12-06), it reports 2 type errors in `src/components/AudioPlayer.astro` (`hidden` on `<svg>`). Adding the two packages and fixing those errors is its own change; then add it to the medium row.
