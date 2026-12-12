@@ -26,7 +26,9 @@ For a long time, each one had its own notes, its own rules and its own half-reme
 
 Every new AI session started from zero. I spent a lot of time explaining my own work back to it.
 
-[SHAUN: the moment you knew you needed this. One or two lines, in your words.]
+It got worse when I upgraded to the $200 a month Claude plan and started building in every project at once. I set up the same processes in each one, over and over. None of them stayed up to date.
+
+Keeping them all in sync was exhausting. I needed one place that could pass every change down to all my projects.
 
 A month ago I built a hub that sits on top of all of it. I call it my chief of staff.
 
@@ -144,7 +146,7 @@ My part was the voice notes and the decisions.
 
 The hub only runs when I start it. I'm still the one who opens every session and reads every answer.
 
-[SHAUN: a number you're comfortable sharing. How many sessions a day, or how long a build waits on you.]
+I run at least four AI agents a day, each on a different job. When one finishes, I start the next.
 
 What I want next is one page that shows every agent at once and only the decisions that need me. Everything sent out into the world stays my click.
 
