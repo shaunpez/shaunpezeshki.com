@@ -1,0 +1,21 @@
+{
+  "project": "shaunpezeshki.com",
+  "tokens": {
+    "--ink": "#161b18",
+    "--muted": "#5a635d",
+    "--accent": "#0e7c74",
+    "--accent-deep": "#075f59",
+    "--paper": "#ffffff"
+  },
+  "cover": {
+    "width": 1376,
+    "height": 768,
+    "margin": 32,
+    "crops": [
+      { "ratio": "16/10", "where": "Stories feature (PostFeature)" },
+      { "ratio": "4/3", "where": "Story rows and phones (PostRow)" },
+      { "ratio": "3/2", "where": "About timeline (Moments)" },
+      { "ratio": "1.91/1", "where": "Link previews (LinkedIn, X)" }
+    ]
+  }
+}

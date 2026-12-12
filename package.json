@@ -29,10 +29,12 @@
   "license": "0BSD",
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "node scripts/check-covers.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "npm run build && wrangler deploy",
+    "check:covers": "node scripts/check-covers.mjs",
     "audio": "node scripts/audio/generate-audio.js",
     "check:audio": "node scripts/audio/generate-audio.js --check",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md,css}\"",
