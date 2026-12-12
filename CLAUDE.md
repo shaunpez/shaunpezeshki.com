@@ -29,6 +29,7 @@ Deploys are automatic: `.github/workflows/deploy.yml` deploys every push to `mai
 
 - Blog posts live in `src/blog/post-N.md` (plain Markdown). The `blog` collection in `src/content.config.ts` loads `post-*.md` only, so `post-49.md-draft` style files are ignored.
 - Images: `src/blog/images/filename.jpg`, referenced in frontmatter and body as `./images/filename.jpg`. Astro optimizes them at build time. Raw HTML `<img>` tags in a post are not processed, so those images live in `public/images/blog/` and use `/images/blog/filename.jpg`. Prefer Markdown `![alt](./images/...)`.
+- Diagrams: source HTML in `diagrams/post-N/`, drawn with the global `system-diagram` skill and rendered to PNG in `src/blog/images/`. To change one, edit its HTML and render again.
 - Audio: `public/audio/{slug}.mp3`, made by `npm run audio` (see Commands). `AudioPlayer.astro` checks for the file at build time; no frontmatter needed.
 - TikTok embeds in a post body load the TikTok script automatically on that post only.
 
