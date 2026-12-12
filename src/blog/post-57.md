@@ -2,12 +2,12 @@
 title: "How My AI Chief of Staff Runs Everything I Build"
 seoTitle: "How I Built an AI Chief of Staff With Claude Code"
 seoDescription: "One hub, one brain per part of my life, and one skill per job. How my AI chief of staff is put together, how a session reads it, and what still breaks."
-date: "2026-12-XX"
+date: "2026-12-20"
 slug: "ai-chief-of-staff"
 category: "AI"
 excerpt: "I run a company, client sites, my own products, a volunteer group and this blog. Here is the one setup that keeps them from colliding, and how every AI session reads it."
 image: "./images/ai-chief-of-staff-hero.png"
-draft: true
+draft: false
 tags:
   - AI
   - Building With AI
