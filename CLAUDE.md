@@ -15,6 +15,7 @@ npm run preview      # Serve the production build locally
 npm run deploy       # Build + wrangler deploy to Cloudflare
 npm run audio        # Record audio for new posts and re-record posts whose text changed (Google TTS, needs z_google/service-google-key.json)
 npm run check:audio  # List posts whose audio is missing or out of date; free, no Google call
+npm run check:covers # Fail on any cover that isn't the cover shape; also runs before every build
 ```
 
 **Every new post and every change to a post's spoken text (title or body) gets its audio recorded before it ships.** Run `npm run audio` after the edit and commit the new `.mp3` with it. It records only the posts that need it: `scripts/audio/hashes.json` remembers the text each file was recorded from, so frontmatter, search titles and link targets don't trigger a re-record. A post costs about $0.15 (about 5,000 characters on the Chirp 3 HD voice, $30 per million characters, usually inside Google's free monthly allowance).
@@ -29,7 +30,8 @@ Deploys are automatic: `.github/workflows/deploy.yml` deploys every push to `mai
 
 - Blog posts live in `src/blog/post-N.md` (plain Markdown). The `blog` collection in `src/content.config.ts` loads `post-*.md` only, so `post-49.md-draft` style files are ignored.
 - Images: `src/blog/images/filename.jpg`, referenced in frontmatter and body as `./images/filename.jpg`. Astro optimizes them at build time. Raw HTML `<img>` tags in a post are not processed, so those images live in `public/images/blog/` and use `/images/blog/filename.jpg`. Prefer Markdown `![alt](./images/...)`.
-- Diagrams: source HTML in `diagrams/post-N/`, drawn with the global `system-diagram` skill and rendered to PNG in `src/blog/images/`. To change one, edit its HTML and render again.
+- Covers (the frontmatter `image`): 1376 x 768. The site crops covers from the center: 16:10 on the Stories feature, 4:3 on story rows and on phones, 3:2 on the About timeline, and about 1.91:1 in link previews. So anything that must show sits in the center 1024 x 720.
+- Diagrams: source HTML in `diagrams/post-N/`, drawn with the global `system-diagram` skill and rendered to PNG in `src/blog/images/`. To change one, edit its HTML and render again. `diagrams/diagram.config.json` holds this site's colors and the cover crops above; a drawn cover uses the skill's `cover` preset, and the render fails if the drawing leaves the safe area.
 - Audio: `public/audio/{slug}.mp3`, made by `npm run audio` (see Commands). `AudioPlayer.astro` checks for the file at build time; no frontmatter needed.
 - TikTok embeds in a post body load the TikTok script automatically on that post only.
 
@@ -104,6 +106,8 @@ Code Standard (`~/.claude/skills/code-standard/SKILL.md`): when Shaun corrects a
 | Keys and the Google service key stay out of git | `.gitignore` (`.env*`, `z_google/`) | Before 2026-12-06 |
 | Every published post has audio that matches its current text | `npm run check:audio` fails on a missing or stale recording; the deploy workflow records them (warns until `GOOGLE_TTS_KEY` exists) | 2026-12-07 |
 | The privacy policy names every tracker and third party the site loads | Judgment call (`src/pages/privacy-policy.astro`) | Before 2026-12-06 |
+| Every cover has the cover shape (about 7:4, at least 1366 wide), so every crop shows it whole | `scripts/check-covers.mjs`, run before every `npm run build` (`prebuild`), so a bad cover stops the deploy | 2026-12-12 |
+| A drawn cover keeps its drawing inside the area every crop shows | The `system-diagram` skill's `render.py` fails, using the crops in `diagrams/diagram.config.json` | 2026-12-12 |
 
 ## Checks
 Run the checks for the size of the change (global CLAUDE.md, "Testing"). There are no tests and no linter; Prettier (`npm run format`) formats but nothing checks it.
