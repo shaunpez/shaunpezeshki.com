@@ -1,0 +1,15 @@
+<figure class="dg">
+  <div class="dg-title">How a request moves</div>
+  <div class="dg-sub">One skill per job. Free tools first.</div>
+  <div class="dg-body stack" style="--gap:40px">
+    <div class="box" id="q1" data-to="q2"><div class="name">A request</div><div class="note">"Draw a diagram for my post."</div></div>
+    <div class="box" id="q2" data-to="q3"><div class="name">Global rules</div><div class="note">Which skill does this job?</div></div>
+    <div class="box" id="q3" data-to="q4"><div class="name">One skill</div><div class="chips"><span class="chip">Design</span><span class="chip">Writing</span><span class="chip">Logos</span><span class="chip">Video</span><span class="chip key">Diagrams</span></div></div>
+    <div class="cols-2" style="--gap:56px; grid-template-columns: 1.15fr 1fr">
+      <div class="box lit" id="q4" data-to="q5 q6"><div class="name">Free tools first</div><div class="note">Drawn as code on my laptop.</div></div>
+      <div class="box ghost" id="q5"><div class="name">Paid model</div><div class="note">Only after I see the price and say yes.</div></div>
+    </div>
+    <div class="box" id="q6" data-to="q7"><div class="name">The result</div><div class="note">I review it and decide.</div></div>
+    <div class="box" id="q7"><div class="name">Daily log</div><div class="note">So the next session knows what happened.</div></div>
+  </div>
+</figure>

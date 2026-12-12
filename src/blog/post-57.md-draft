@@ -6,7 +6,7 @@ date: "2026-12-XX"
 slug: "ai-chief-of-staff"
 category: "AI"
 excerpt: "I run a company, client sites, my own products, a volunteer group and this blog. Here is the one setup that keeps them from colliding, and how every AI session reads it."
-image: "./images/ai-chief-of-staff-map.png"
+image: "./images/ai-chief-of-staff-hero.png"
 draft: true
 tags:
   - AI
@@ -16,7 +16,7 @@ tags:
   - Technical Strategy
 ---
 
-![Diagram of my AI chief of staff. One hub on top, four worlds below it, and each world holds one brain and its code repos.](./images/ai-chief-of-staff-map.png)
+![A hand-drawn sketch of my AI chief of staff. One hub box on the left, with lines out to four world boxes on the right, each holding a brain and its code.](./images/ai-chief-of-staff-hero.png)
 
 <div class="prose prose-lg max-w-none mt-10">
 
@@ -52,7 +52,7 @@ None of this came out right the first time. On day one, I sorted every project b
 
 The next day I moved everything again, by world. Type told me what a thing was. World told me where its knowledge lived.
 
-[DIAGRAM 1: the map. Hub on top, worlds below, each world with one brain and its repos.]
+![A hand-drawn map of my AI chief of staff. The hub holds this week's top 3, an inbox, a decision log, a tools map and a daily log. Below it sit four worlds, my company, me, a volunteer group and more worlds. Each one has a brain and its code.](./images/ai-chief-of-staff-map.png)
 
 ## The Hub on Top
 
@@ -86,7 +86,7 @@ An AI session doesn't remember yesterday. So the setup has to hand it the right 
 
 By the time I type my first message, the agent already knows who I am, what I care about and what we decided last week.
 
-[DIAGRAM 2: the read order, as a loop. Global rules, project rules, brain, the work, the log, back to the start.]
+![A hand-drawn diagram of how a session reads the setup. First the global rules, then the project rules, then the brain, then the work, then the daily log. An arrow runs from the log back to the brain for the next session.](./images/ai-chief-of-staff-read-order.png)
 
 ## One Skill per Job
 
@@ -106,7 +106,7 @@ So the global rules file now names one skill for each kind of job.
 
 When I install a skill the map doesn't name, the next session flags it.
 
-[DIAGRAM 3: how a request moves. Request, rules file, one skill, free tools first, paid only with a yes, the result, the log.]
+![A hand-drawn diagram of how a request moves. The request goes to the global rules, which pick one skill, here the diagram skill. Free tools run first. A paid model runs only after I see the price and say yes. Then comes the result, and the daily log.](./images/ai-chief-of-staff-request-path.png)
 
 ## Free Checks First
 
@@ -134,7 +134,7 @@ The words started as voice notes I dictated, filed in my personal brain.
 
 A skill with my voice rules turned them into a draft. A last pass cleaned up anything that read like AI.
 
-The diagrams were drawn as code, in this site's colors. No image model. One skill now handles every diagram like these, so the next one looks like it belongs with the last.
+The diagrams were drawn as code, in this site's colors, with a hand-drawn look. No image model. One skill now handles every diagram like these, so the next one looks like it belongs with the last.
 
 When the post ships, the audio version records itself.
 
