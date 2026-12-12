@@ -25,7 +25,7 @@ rounded:
 
 Chosen Oct 2026 after Shaun compared real reference sites (board: https://app.superset.sh/page/shaun-s-site-directions-p8qgvr). He picked a mix:
 
-- Light and airy like uphighstudio.com (his studio), not copied from it.
+- Light and airy like uphighstudio.com (his company), not copied from it.
 - The clean text structure of justinwelsh.me and jamesclear.com.
 - More imagery, like nesslabs.com and fs.blog.
 - From stevenbartlett.com: lots of photos of him, a story, a business showcase. Told through his own essays, not his upbringing.
